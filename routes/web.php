@@ -17,6 +17,10 @@ Route::middleware("auth")->group(function () {
     // Rutas exclusivas del administrador
     Route::prefix('admin')->name('admin.')->group(function () {
         Route::get('/home', [AdminController::class, 'home'])->name('home');
+
+        // Expedientes
+        Route::get('/expedientes', [\App\Http\Controllers\ExpedienteController::class, 'index'])->name('expedientes.index');
+        Route::get('/expedientes/buscar', [\App\Http\Controllers\ExpedienteController::class, 'buscar'])->name('expedientes.buscar');
         
         // Gestión de usuarios
         Route::get('/usuarios', [UserController::class, 'index'])->name('usuarios.index');

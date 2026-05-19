@@ -33,7 +33,9 @@
     <div id="wrapper">
 
         {{-- SIDEBAR --}}
-        @include('layouts.partials.sidebar')
+        @if(empty($hide_sidebar))
+            @include('layouts.partials.sidebar')
+        @endif
 
         {{-- CONTENT WRAPPER --}}
         <div id="content-wrapper" class="d-flex flex-column">

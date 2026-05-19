@@ -7,15 +7,22 @@
     </button>
 
     {{-- Topbar Brand Label --}}
-    <span class="d-none d-sm-inline-block font-weight-bold text-dark ml-2">
+    <a href="{{ url('/home') }}" class="d-none d-sm-inline-block font-weight-bold text-dark ml-2" style="text-decoration: none;">
         <i class="fas fa-shield-alt text-dark mr-1"></i> Panel de Administración
-    </span>
+    </a>
 
     {{-- Topbar Navbar --}}
     <ul class="navbar-nav ml-auto">
 
         {{-- Divider --}}
         <div class="topbar-divider d-none d-sm-block"></div>
+
+        {{-- Enlace a Expedientes --}}
+        <li class="nav-item mx-1">
+            <a class="nav-link text-dark" href="{{ route('admin.expedientes.index') }}">
+                <i class="fas fa-folder-open mr-1"></i> Expedientes
+            </a>
+        </li>
 
         {{-- Badge de Rol --}}
         <li class="nav-item d-flex align-items-center mr-3">
