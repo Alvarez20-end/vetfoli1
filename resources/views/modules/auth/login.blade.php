@@ -14,8 +14,8 @@
 
                         {{-- Panel izquierdo con logo --}}
                         <div class="col-lg-6 d-none d-lg-flex align-items-center justify-content-center"
-                             style="background: linear-gradient(135deg, #f48fb1 0%, #ec407a 100%); min-height: 400px;">
-                            <img src="{{ asset('img/logo1.png') }}"
+                             style="background: linear-gradient(135deg, #60a5fa 0%, #2563eb 100%); min-height: 400px;">
+                            <img src="{{ asset('img/logo2.png') }}"
                                  alt="Logo Veterinaria"
                                  class="img-fluid"
                                  style="max-width: 75%; filter: drop-shadow(0 4px 16px rgba(0,0,0,0.25));">
